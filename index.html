@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prady Saligram</title>
+<meta name="description" content="Prady Saligram — Math, CS & Statistics at Stanford. Quant trading and machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#F6F5F1; --ink:#1B1B18; --muted:#55534C; --soft:#6B685F; --line:#E2DFD6; --accent:#2F5D46; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:'Geist',system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+.nav, .footer { max-width:1440px; margin:0 auto; padding:28px 64px; display:flex; justify-content:space-between; align-items:center; }
+.mark { font-family:'Instrument Serif',serif; font-size:24px; text-decoration:none; }
+.links { display:flex; gap:32px; font-size:14px; color:var(--soft); }
+.links a { text-decoration:none; } .links a:hover { color:var(--ink); }
+main { max-width:760px; margin:0 auto; padding:96px 24px 64px; }
+.label { font-family:'Geist Mono',monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); }
+.hero { display:flex; flex-direction:column; gap:28px; padding-bottom:72px; }
+h1 { font-family:'Instrument Serif',serif; font-weight:400; font-size:clamp(42px,7vw,76px); line-height:1.04; letter-spacing:-.02em; margin:0; text-wrap:balance; }
+h1 em { color:var(--accent); }
+.lede { font-size:18px; line-height:1.6; color:#45433D; margin:0; max-width:620px; }
+.social { display:flex; flex-wrap:wrap; gap:12px 24px; font-size:15px; }
+.social a { text-decoration:none; border-bottom:1px solid #B9B5AA; padding-bottom:2px; }
+.social a:hover { border-color:var(--ink); }
+section.block { display:flex; flex-direction:column; gap:24px; padding:56px 0; border-top:1px solid var(--line); scroll-margin-top:24px; }
+.entries { display:flex; flex-direction:column; gap:20px; }
+.row { display:grid; grid-template-columns:148px 1fr; gap:24px; padding:4px 0; }
+.date { font-family:'Geist Mono',monospace; font-size:13px; color:var(--soft); padding-top:3px; white-space:nowrap; }
+.role { font-size:17px; font-weight:500; line-height:1.4; }
+.role a { text-decoration:none; } .role a:hover { text-decoration:underline; text-underline-offset:3px; }
+.org { color:var(--accent); }
+.note { font-size:15px; line-height:1.55; color:var(--muted); margin:4px 0 0; }
+.tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+.tag { font-family:'Geist Mono',monospace; font-size:12px; color:var(--accent); border:1px solid #C9D6CD; border-radius:999px; padding:3px 10px; white-space:nowrap; text-decoration:none; }
+a.tag:hover { background:#E8EEE9; }
+.footer { border-top:1px solid var(--line); font-size:13px; color:var(--soft); }
+@media (max-width: 720px) {
+  .nav, .footer { padding:20px 24px; }
+  .links { gap:18px; font-size:13px; }
+  .links a.hide-sm { display:none; }
+  main { padding-top:48px; }
+  .row { grid-template-columns:1fr; gap:4px; }
+  .date { padding:0; font-size:12px; }
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="mark" href="#top">Prady Saligram</a>
+  <nav class="links"><a href="#work">Work</a><a href="#research">Research</a><a class="hide-sm" href="#about">About</a><a href="mailto:saligram@stanford.edu">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="label">Stanford · Math, CS &amp; Statistics</div>
+    <h1>I trade options and teach models to read <em>markets.</em></h1>
+    <p class="lede">I'm Prady, a Stanford student working where stochastic math meets machine learning. Most recently a quant trader at Citadel Securities; before that, post-training Granite 4.0 at IBM Research.</p>
+    <div class="social">
+      <a href="mailto:saligram@stanford.edu">saligram@stanford.edu</a>
+      <a href="https://github.com/prady-saligram" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/prady-saligram/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener">arXiv</a>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="label">Work</div>
+    <div class="entries">
+      <div class="row"><div class="date">Jun – Aug 2026</div><div><div class="role">Quantitative Trader, <a class="org" href="https://www.citadelsecurities.com" target="_blank" rel="noopener">Citadel Securities</a></div><p class="note">Options trading, New York.</p></div></div>
+      <div class="row"><div class="date">Jun – Sep 2025</div><div><div class="role">Machine Learning Engineer, <a class="org" href="https://research.ibm.com" target="_blank" rel="noopener">IBM Research</a></div><p class="note">Post-trained every size of Granite 4.0; tuned alignment, filtering, and eval pipelines.</p></div></div>
+      <div class="row"><div class="date">Dec 2024 – Mar 2025</div><div><div class="role">Quantitative Research Analyst, <a class="org" href="https://msande.stanford.edu" target="_blank" rel="noopener">Stanford MS&amp;E</a></div><p class="note">End-to-end LLM pipeline over 10-K filings, with retrieval conditioning for time-series prediction.</p></div></div>
+      <div class="row"><div class="date">Jan 2025</div><div><div class="role">Intern, <a class="org" href="https://www.citadelsecurities.com" target="_blank" rel="noopener">Citadel Securities</a></div><p class="note">Market-making program in Miami; 3rd in the final trading competition.</p></div></div>
+      <div class="row"><div class="date">Jun – Dec 2024</div><div><div class="role">CURIS Research Associate, <a class="org" href="https://ai.stanford.edu" target="_blank" rel="noopener">Stanford AI Lab</a></div><p class="note">RoBERTa and multi-task PoS adaptation in JAX under Prof. Chris Manning; low-resource language fine-tuning.</p></div></div>
+      <div class="row"><div class="date">Jul 2024 – Jan 2025</div><div><div class="role">ML Research Assistant, <a class="org" href="https://engineering.stanford.edu" target="_blank" rel="noopener">Stanford Engineering</a></div><p class="note">Scraping and text-extraction agents over 75M+ Chinese-language articles.</p></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="research">
+    <div class="label">Research &amp; projects</div>
+    <div class="entries" style="gap:28px">
+      <div class="row"><div class="date">2025</div><div><div class="role"><a href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener">EmissionNet: Air Quality Pollution Forecasting for Agriculture</a></div><p class="note">Convolutional and transformer models for N₂O emission forecasting; cut test MSE 93% over baselines. Best Model in CS229.</p><div class="tags"><a class="tag" href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener">arXiv 2507.05416</a><span class="tag">PyTorch</span><span class="tag">FlashAttention</span></div></div></div>
+      <div class="row"><div class="date">2025</div><div><div class="role">Horizon-DQN: RL in a delayed-reward environment</div><p class="note">Distributional, multi-step RL on 2048. Averaged 5,694 vs. 1,443 for DQN and reached the 4096 tile.</p><div class="tags"><span class="tag">Deep RL</span><span class="tag">CS224R</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="label">About</div>
+    <div class="row"><div class="date">Background</div><p class="note" style="margin:0;font-size:16px;color:#45433D">Grew up in Dubai, now at Stanford studying stochastic processes, convex optimization, and deep RL. Formerly VP of Hackspace at BASES, Stanford's largest builder org. Off the clock: tennis, the gym, and long bike rides across campus.</p></div>
+  </section>
+</main>
+<footer class="footer"><span>© 2026 Prady Saligram</span><span class="date" style="padding:0">Stanford, CA</span></footer>
+</body>
+</html>
