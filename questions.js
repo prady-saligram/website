@@ -61,18 +61,6 @@ export const BANK = [
   "grp": "twothirds"
  },
  {
-  "sym": "DESKS",
-  "cat": "Trading",
-  "q": "How many trading desks did I sit on at Citadel Securities in summer 2026?",
-  "truth": 2.0,
-  "lo": 1.0,
-  "hi": 10.0,
-  "dp": 0,
-  "unit": "",
-  "note": "Two: the Volatility Risk Book and Delta1.",
-  "grp": "desks"
- },
- {
   "sym": "POKER",
   "cat": "Trading",
   "q": "Where did I place at SoCal Poker?",
