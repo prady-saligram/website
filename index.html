@@ -4,94 +4,148 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prady Saligram</title>
-<meta name="description" content="Prady Saligram — Math, CS & Statistics at Stanford. Quant trading and machine learning.">
+<meta name="description" content="Prady Saligram. Quant researcher at Headlands Technologies. Math and CS at Stanford.">
+<meta property="og:title" content="Prady Saligram">
+<meta property="og:description" content="Quant researcher at Headlands. Make me a market.">
+<meta property="og:image" content="https://prady-saligram.github.io/website/img/aura.webp">
+<link rel="icon" href="img/aura.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<style>
-:root { --bg:#F6F5F1; --ink:#1B1B18; --muted:#55534C; --soft:#6B685F; --line:#E2DFD6; --accent:#2F5D46; }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:'Geist',system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
-a { color:inherit; }
-.nav, .footer { max-width:1440px; margin:0 auto; padding:28px 64px; display:flex; justify-content:space-between; align-items:center; }
-.mark { font-family:'Instrument Serif',serif; font-size:24px; text-decoration:none; }
-.links { display:flex; gap:32px; font-size:14px; color:var(--soft); }
-.links a { text-decoration:none; } .links a:hover { color:var(--ink); }
-main { max-width:760px; margin:0 auto; padding:96px 24px 64px; }
-.label { font-family:'Geist Mono',monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); }
-.hero { display:flex; flex-direction:column; gap:28px; padding-bottom:72px; }
-h1 { font-family:'Instrument Serif',serif; font-weight:400; font-size:clamp(42px,7vw,76px); line-height:1.04; letter-spacing:-.02em; margin:0; text-wrap:balance; }
-h1 em { color:var(--accent); }
-.lede { font-size:18px; line-height:1.6; color:#45433D; margin:0; max-width:620px; }
-.social { display:flex; flex-wrap:wrap; gap:12px 24px; font-size:15px; }
-.social a { text-decoration:none; border-bottom:1px solid #B9B5AA; padding-bottom:2px; }
-.social a:hover { border-color:var(--ink); }
-section.block { display:flex; flex-direction:column; gap:24px; padding:56px 0; border-top:1px solid var(--line); scroll-margin-top:24px; }
-.entries { display:flex; flex-direction:column; gap:20px; }
-.row { display:grid; grid-template-columns:148px 1fr; gap:24px; padding:4px 0; }
-.date { font-family:'Geist Mono',monospace; font-size:13px; color:var(--soft); padding-top:3px; white-space:nowrap; }
-.role { font-size:17px; font-weight:500; line-height:1.4; }
-.role a { text-decoration:none; } .role a:hover { text-decoration:underline; text-underline-offset:3px; }
-.org { color:var(--accent); }
-.note { font-size:15px; line-height:1.55; color:var(--muted); margin:4px 0 0; }
-.tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
-.tag { font-family:'Geist Mono',monospace; font-size:12px; color:var(--accent); border:1px solid #C9D6CD; border-radius:999px; padding:3px 10px; white-space:nowrap; text-decoration:none; }
-a.tag:hover { background:#E8EEE9; }
-.footer { border-top:1px solid var(--line); font-size:13px; color:var(--soft); }
-@media (max-width: 720px) {
-  .nav, .footer { padding:20px 24px; }
-  .links { gap:18px; font-size:13px; }
-  .links a.hide-sm { display:none; }
-  main { padding-top:48px; }
-  .row { grid-template-columns:1fr; gap:4px; }
-  .date { padding:0; font-size:12px; }
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="game.css">
 </head>
 <body>
-<header class="nav">
-  <a class="mark" href="#top">Prady Saligram</a>
-  <nav class="links"><a href="#work">Work</a><a href="#research">Research</a><a class="hide-sm" href="#about">About</a><a href="mailto:saligram@stanford.edu">Contact</a></nav>
-</header>
-<main id="top">
-  <section class="hero">
-    <div class="label">Stanford · Math, CS &amp; Statistics</div>
-    <h1>I trade options and teach models to read <em>markets.</em></h1>
-    <p class="lede">I'm Prady, a Stanford student working where stochastic math meets machine learning. Most recently a quant trader at Citadel Securities; before that, post-training Granite 4.0 at IBM Research.</p>
-    <div class="social">
-      <a href="mailto:saligram@stanford.edu">saligram@stanford.edu</a>
-      <a href="https://github.com/prady-saligram" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/prady-saligram/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener">arXiv</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+
+<main class="wrap">
+  <header class="hero">
+    <div class="orb"><img src="img/aura.webp" alt=""></div>
+    <div class="intro">
+      <h1>Prady Saligram</h1>
+      <p>I work where markets meet machine learning. Currently a quant researcher at <a href="https://www.headlandstech.com" target="_blank" rel="noopener">Headlands Technologies</a>. I study mathematics and computer science (AI) at <a href="https://www.stanford.edu" target="_blank" rel="noopener">Stanford</a>, where I've done research with the <a href="https://nlp.stanford.edu" target="_blank" rel="noopener">Stanford NLP Group</a> under Chris Manning and built 40M-article text pipelines for Jennifer Pan's lab.</p>
+      <p>Before Headlands, I spent a summer on <a href="https://www.citadelsecurities.com" target="_blank" rel="noopener">Citadel Securities</a>' Vol Risk Book and Delta1 desks, and post-trained Granite 4.0 at <a href="https://research.ibm.com" target="_blank" rel="noopener">IBM Research</a>. On the side I run my own market-making stack, write poker bots, and build agents that don't stop: Mobius won two tracks at TreeHacks 2026.</p>
+      <nav class="icons" aria-label="Links">
+        <a href="mailto:saligram@stanford.edu" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="https://x.com/PradySaligram" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+        <a href="https://www.linkedin.com/in/prady-saligram/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+        <a href="https://github.com/prady-saligram" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        <a href="https://arxiv.org/search/?searchtype=author&amp;query=Saligram" target="_blank" rel="noopener" aria-label="arXiv"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="strip" aria-label="At a glance">
+    <div>
+      <div class="lbl">Work</div>
+      <ol class="idx">
+        <li><a href="https://www.headlandstech.com" target="_blank" rel="noopener">Headlands Technologies</a><sup>now</sup></li>
+        <li><a href="https://www.citadelsecurities.com" target="_blank" rel="noopener">Citadel Securities</a><sup>2026</sup></li>
+        <li><a href="https://research.ibm.com" target="_blank" rel="noopener">IBM Research</a><sup>2025</sup></li>
+        <li><a href="https://nlp.stanford.edu" target="_blank" rel="noopener">Stanford NLP Group</a><sup>2024</sup></li>
+        <li>Stanford MS&amp;E<sup>2024</sup></li>
+      </ol>
+    </div>
+    <div>
+      <div class="lbl">Recognition</div>
+      <ol class="idx">
+        <li>TreeHacks 2026, YC + Modal tracks</li>
+        <li>Citadel Securities Invitational, highest PnL</li>
+        <li>UChicago Midwest Trading, 4th</li>
+        <li>British Math Olympiad qualifier</li>
+        <li>Tau Beta Pi</li>
+      </ol>
+    </div>
+    <div>
+      <div class="lbl">Elsewhere</div>
+      <ol class="idx">
+        <li><a href="mailto:saligram@stanford.edu">Email</a></li>
+        <li><a href="https://x.com/PradySaligram" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://github.com/prady-saligram" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/prady-saligram/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://devpost.com/saligram" target="_blank" rel="noopener">Devpost</a></li>
+      </ol>
     </div>
   </section>
 
-  <section class="block" id="work">
-    <div class="label">Work</div>
-    <div class="entries">
-      <div class="row"><div class="date">Jun – Aug 2026</div><div><div class="role">Quantitative Trader, <a class="org" href="https://www.citadelsecurities.com" target="_blank" rel="noopener">Citadel Securities</a></div><p class="note">Options trading, New York.</p></div></div>
-      <div class="row"><div class="date">Jun – Sep 2025</div><div><div class="role">Machine Learning Engineer, <a class="org" href="https://research.ibm.com" target="_blank" rel="noopener">IBM Research</a></div><p class="note">Post-trained every size of Granite 4.0; tuned alignment, filtering, and eval pipelines.</p></div></div>
-      <div class="row"><div class="date">Dec 2024 – Mar 2025</div><div><div class="role">Quantitative Research Analyst, <a class="org" href="https://msande.stanford.edu" target="_blank" rel="noopener">Stanford MS&amp;E</a></div><p class="note">End-to-end LLM pipeline over 10-K filings, with retrieval conditioning for time-series prediction.</p></div></div>
-      <div class="row"><div class="date">Jan 2025</div><div><div class="role">Intern, <a class="org" href="https://www.citadelsecurities.com" target="_blank" rel="noopener">Citadel Securities</a></div><p class="note">Market-making program in Miami; 3rd in the final trading competition.</p></div></div>
-      <div class="row"><div class="date">Jun – Dec 2024</div><div><div class="role">CURIS Research Associate, <a class="org" href="https://ai.stanford.edu" target="_blank" rel="noopener">Stanford AI Lab</a></div><p class="note">RoBERTa and multi-task PoS adaptation in JAX under Prof. Chris Manning; low-resource language fine-tuning.</p></div></div>
-      <div class="row"><div class="date">Jul 2024 – Jan 2025</div><div><div class="role">ML Research Assistant, <a class="org" href="https://engineering.stanford.edu" target="_blank" rel="noopener">Stanford Engineering</a></div><p class="note">Scraping and text-extraction agents over 75M+ Chinese-language articles.</p></div></div>
+  <section class="mm" id="market-wrap">
+    <div class="head">
+      <h2>Make me a market</h2>
+      <p>Five questions, mostly about me. Quote a bid and an ask; my bot trades against you whenever you're wrong.</p>
+    </div>
+    <div id="market">
+      <div id="stage">
+        <section id="intro" class="screen on">
+          <p class="kicker">Instead of a résumé</p>
+          <h1>Tight and right.</h1>
+          <p class="lede">Drag the two handles or type the numbers. Your ask can be at most twice your bid. Inside the market and narrow scores most; get lifted or hit and you pay.</p>
+          <button id="start" class="go">Quote the first one</button>
+        </section>
+        <section id="round" class="screen">
+          <div class="meta"><span id="qnum">1 / 5</span><span id="pnl">PnL 0</span></div>
+          <h2 id="question"></h2>
+          <div class="quote">
+            <label class="side bid"><span>Bid</span><input id="bidIn" inputmode="decimal" autocomplete="off"></label>
+            <span class="width" id="width"></span>
+            <label class="side ask"><span>Ask</span><input id="askIn" inputmode="decimal" autocomplete="off"></label>
+          </div>
+          <div id="line" class="line" aria-label="Bid and ask on a number line">
+            <div class="track"></div><div class="band" id="band"></div>
+            <div class="truth" id="truth"><span></span></div>
+            <button class="knob bid" id="bidK" aria-label="Bid"></button>
+            <button class="knob ask" id="askK" aria-label="Ask"></button>
+            <div class="ticks" id="ticks"></div>
+          </div>
+          <div class="result" id="result" aria-live="polite"></div>
+          <button id="send" class="go">Send quote</button>
+        </section>
+        <section id="end" class="screen">
+          <p class="kicker" id="grade"></p>
+          <h1 id="final"></h1>
+          <ol id="recap" class="recap"></ol>
+          <div class="endbar">
+            <button id="again" class="go">Trade again</button>
+            <a class="mail" id="mailScore" href="mailto:saligram@stanford.edu">Send me your PnL</a>
+          </div>
+        </section>
+      </div>
+      <footer class="tape" aria-hidden="true"><div id="tape"></div></footer>
     </div>
   </section>
 
-  <section class="block" id="research">
-    <div class="label">Research &amp; projects</div>
-    <div class="entries" style="gap:28px">
-      <div class="row"><div class="date">2025</div><div><div class="role"><a href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener">EmissionNet: Air Quality Pollution Forecasting for Agriculture</a></div><p class="note">Convolutional and transformer models for N₂O emission forecasting; cut test MSE 93% over baselines. Best Model in CS229.</p><div class="tags"><a class="tag" href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener">arXiv 2507.05416</a><span class="tag">PyTorch</span><span class="tag">FlashAttention</span></div></div></div>
-      <div class="row"><div class="date">2025</div><div><div class="role">Horizon-DQN: RL in a delayed-reward environment</div><p class="note">Distributional, multi-step RL on 2048. Averaged 5,694 vs. 1,443 for DQN and reached the 4096 tile.</p><div class="tags"><span class="tag">Deep RL</span><span class="tag">CS224R</span></div></div></div>
+  <section class="built" id="built">
+    <h2>Things I've Built</h2>
+    <p class="sub">Research, trading systems, and a few older projects that were more fun than they had any right to be.</p>
+    <div class="pills" role="tablist">
+      <button class="on" data-f="all">All</button>
+      <button data-f="research">Research</button>
+      <button data-f="markets">Markets</button>
+      <button data-f="product">Product</button>
     </div>
-  </section>
-
-  <section class="block" id="about">
-    <div class="label">About</div>
-    <div class="row"><div class="date">Background</div><p class="note" style="margin:0;font-size:16px;color:#45433D">Grew up in Dubai, now at Stanford studying stochastic processes, convex optimization, and deep RL. Formerly VP of Hackspace at BASES, Stanford's largest builder org. Off the clock: tennis, the gym, and long bike rides across campus.</p></div>
+    <div class="grid">
+<article class="card" data-cat="product"><div class="cover"><img src="img/mobius.webp" alt="" loading="lazy"></div><div class="tags"><span>AI</span><span>Agents</span><span>TreeHacks</span></div><h3>Mobius</h3><p>An autonomous founder agent that runs for days, keeps its memory, and builds a company end to end: code, marketing, ops, legal. Won the Y Combinator and Modal Sandbox tracks at TreeHacks 2026.</p><div class="acts"><a href="https://devpost.com/software/mobius-the-first-ai-agent-to-build-a-unicorn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>View</a></div></article>
+<article class="card" data-cat="markets"><div class="cover"><img src="img/desk.webp" alt="" loading="lazy"></div><div class="tags"><span>Market making</span><span>Live</span></div><h3>hl-desk</h3><p>My own market-making stack. Quoting, inventory and risk across Kalshi, Polymarket and Hyperliquid, with Kalshi trading live.</p><div class="acts"><span class="private">Private</span></div></article>
+<article class="card" data-cat="research"><div class="cover"><img src="img/granite.webp" alt="" loading="lazy"></div><div class="tags"><span>LLM post-training</span><span>IBM Research</span></div><h3>Data for Granite 4.0</h3><p>Sharded FAISS IVF-PQ semantic dedup over ~10M documents plus entropy, KL and mutual-information filters for Granite 4.0 post-training. +4.3 points on average across GSM8K, MATH, MMLU, AIME and GPQA.</p><div class="acts"><a href="https://www.ibm.com/granite" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>View</a></div></article>
+<article class="card" data-cat="research"><div class="cover"><img src="img/2048.webp" alt="" loading="lazy"></div><div class="tags"><span>RL</span><span>arXiv</span></div><h3>Horizon-DQN</h3><p>Distributional, multi-step RL in a delayed-reward world. Beat DQN by 4x on 2048 and reached the 4096 tile.</p><div class="acts"><a href="https://arxiv.org/abs/2507.05465" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Paper</a><a href="https://github.com/mrTSB/2048-reinforcement-learning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a></div></article>
+<article class="card" data-cat="research"><div class="cover"><img src="img/emission.webp" alt="" loading="lazy"></div><div class="tags"><span>Forecasting</span><span>arXiv</span></div><h3>EmissionNet</h3><p>Convolutional and transformer models for agricultural N₂O emissions. Cut test error 93% over baselines; best model in CS 229.</p><div class="acts"><a href="https://arxiv.org/abs/2507.05416" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Paper</a><a href="https://github.com/mrTSB/emission-net" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a></div></article>
+<article class="card" data-cat="markets"><div class="cover"><img src="img/poker.webp" alt="" loading="lazy"></div><div class="tags"><span>Game theory</span><span>Sequoia</span></div><h3>No Limit pokerbot</h3><p>A heads-up no-limit hold&#x27;em bot for No Limit, the pokerbot tournament run at Sequoia with OpenAI and Citadel Securities.</p><div class="acts"><span class="private">Private</span></div></article>
+<article class="card" data-cat="research"><div class="cover"><img src="img/berter.webp" alt="" loading="lazy"></div><div class="tags"><span>NLP</span><span>arXiv</span></div><h3>BERTer</h3><p>Making BERT do more with less: multi-task fine-tuning tricks for sentiment, paraphrase and similarity. CS 224N.</p><div class="acts"><a href="https://arxiv.org/abs/2407.14039" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Paper</a><a href="https://github.com/prady-saligram/pradrew-bert" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a></div></article>
+<article class="card" data-cat="research"><div class="cover"><img src="img/graph.webp" alt="" loading="lazy"></div><div class="tags"><span>Graph ML</span><span>In progress</span></div><h3>CodeGraphNN</h3><p>Learning program semantics with heterogeneous graph transformers over RVSDG compiler graphs. With Arthur Wang and Edward Adams, CS 224W.</p><div class="acts"><span class="private">Private</span></div></article>
+<article class="card" data-cat="markets"><div class="cover"><img src="img/strategy.webp" alt="" loading="lazy"></div><div class="tags"><span>Systematic</span><span>Open source</span></div><h3>Quant Strategy Suite</h3><p>A workbench of systematic strategies, backtests and factor experiments.</p><div class="acts"><a href="https://github.com/prady-saligram/quant-strategy-suite" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a></div></article>
+<article class="card" data-cat="product"><div class="cover"><img src="img/nftace.webp" alt="" loading="lazy"></div><div class="tags"><span>Web3</span><span>Social impact</span></div><h3>NFTAce</h3><p>An ERC-721 marketplace that helped Kenyan artists sell their work after the pandemic. Shown at the Dubai Cares Pavilion, Expo 2020.</p><div class="acts"><a href="https://github.com/prady-saligram/NFTAce" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a></div></article>
+<article class="card" data-cat="product"><div class="cover"><img src="img/rail.webp" alt="" loading="lazy"></div><div class="tags"><span>Vision</span><span>Hardware</span></div><h3>RAIL Bot</h3><p>A Raspberry Pi CNN mounted on highway guardrails to flag road anomalies, built with Dubai&#x27;s Roads and Transport Authority.</p><div class="acts"><span class="private">Private</span></div></article>
+    </div>
   </section>
 </main>
-<footer class="footer"><span>© 2026 Prady Saligram</span><span class="date" style="padding:0">Stanford, CA</span></footer>
+<footer class="foot">© 2026 Prady Saligram</footer>
+
+<script>
+document.querySelectorAll('.pills button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.pills button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.card').forEach(c => c.hidden = !(b.dataset.f === 'all' || c.dataset.cat === b.dataset.f));
+}));
+</script>
+<script type="module" src="game.js"></script>
 </body>
 </html>
