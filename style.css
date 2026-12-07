@@ -1,14 +1,26 @@
-html{background:#fffff8;color:#111}
+:root{--bg:#fffff8;--fg:#1a1a1a;--muted:#777;--link:#1a0dab;--visited:#5b2a86;--chip:#f1efe6;--chipb:#e2dfd2}
+[data-theme=dark]{--bg:#141413;--fg:#e4e2dc;--muted:#8d8b85;--link:#9db8ff;--visited:#c4a8ec;--chip:#1e1e1c;--chipb:#2e2e2b}
+html{background:var(--bg);color:var(--fg);transition:background .2s,color .2s}
 body{margin:0;font:19px/1.55 Charter,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;-webkit-text-size-adjust:100%}
 main{max-width:36em;margin:0 auto;padding:4.5rem 1.25rem 4rem}
-h1{font-size:1.45rem;font-weight:normal;margin:0 0 1.5rem}
-h2{font-size:1rem;font-weight:bold;margin:2.4rem 0 .6rem}
+header{display:flex;align-items:center;justify-content:space-between;margin:0 0 1.5rem}
+h1{font-size:1.45rem;font-weight:normal;margin:0}
+h2{font-size:1rem;font-weight:bold;margin:2.4rem 0 .7rem}
 p{margin:0 0 1rem}
-a{color:#1a0dab;text-underline-offset:2px}
-a:visited{color:#5b2a86}
+a{color:var(--link);text-underline-offset:2px}
+a:visited{color:var(--visited)}
 .log{list-style:none;padding:0;margin:0 0 1rem}
 .log li{padding-left:3.2em;text-indent:-3.2em;margin:0 0 .55rem}
-.log span{display:inline-block;width:3.2em;text-indent:0;color:#777;font-variant-numeric:tabular-nums}
+.log span{display:inline-block;width:3.2em;text-indent:0;color:var(--muted);font-variant-numeric:tabular-nums}
 .small{font-size:.9rem}
-.muted{color:#777;margin-top:2.5rem}
-@media (prefers-color-scheme:dark){html{background:#161614;color:#ddd}a{color:#8cb4ff}a:visited{color:#c0a0e8}.log span,.muted{color:#888}}
+.muted{color:var(--muted);margin-top:2.5rem}
+.links{list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.links a,.links a:visited{display:inline-flex;align-items:center;gap:.45em;padding:.28em .75em;border:1px solid var(--chipb);border-radius:6px;background:var(--chip);color:var(--fg);text-decoration:none;font-size:.9rem}
+.links a:hover{border-color:var(--muted)}
+.links svg{width:1em;height:1em;fill:currentColor}
+#theme{background:none;border:1px solid var(--chipb);border-radius:6px;color:var(--fg);width:2.1rem;height:2.1rem;display:grid;place-items:center;cursor:pointer;padding:0}
+#theme svg{width:1.05rem;height:1.05rem;fill:currentColor;stroke:currentColor}
+#theme .sun{display:none}
+[data-theme=dark] #theme .sun{display:block}
+[data-theme=dark] #theme .moon{display:none}
+.muted2{color:var(--muted)}
